@@ -165,6 +165,7 @@ The objective is to simplify document-based information retrieval by providing a
 
 ## 👩‍💻 Author
 
-**[Your Name]**
+**[Shivanshi Singh]**
 
-GitHub: [Your GitHub Profile URL](https://github.com/YOUR_USERNAME)
+GitHub: [Your GitHub Profile URL]
+(https://github.com/SPARKYDUDE01)
