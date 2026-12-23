@@ -1,0 +1,38 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+venv/
+venv313/
+.venv/
+
+# Node
+node_modules/
+dist/
+
+# IDE
+.vscode/
+
+# Logs
+*.log
+
+# Database backups
+*.db
+*.sqlite
+*.sqlite3
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Uploaded documents - keep user data private
+Backend/uploads/
+gemini/uploads/
+
+# Generated vector database
+gemini/vector_db/

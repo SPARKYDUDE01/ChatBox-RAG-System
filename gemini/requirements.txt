@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+langchain
+langchain-google-genai
+google-generativeai
+sentence-transformers
+faiss-cpu
+pymupdf
+python-dotenv
+sqlalchemy
+mysql-connector-python
+python-jose
+passlib
+bcrypt
+google-cloud-storage
